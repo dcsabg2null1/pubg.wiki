@@ -98,4 +98,4 @@
 	    0 - во всех остальных случаях
 
 	Автовызываемая функция:
-	    AddAdminIterator(playerid)
+	    SetPlayerAdminLevel(playerid, level)
