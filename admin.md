@@ -60,7 +60,7 @@
 	    0 - произошла ошибка при выполнение запроса
 	    1 - запрос успешно выполнен
 
-### LoadPlayerAccount(playerid)
+### LoadPlayerAdminAccount(playerid)
 	Описание:
 	    Загружает админ-аккаунт игрока
 
