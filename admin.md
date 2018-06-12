@@ -68,7 +68,7 @@
 	    0 - игрок не администратор
 	    во всех остальных случаях, возвращаемое значение будет равно уровню админ прав
 
-### SetPlayerAdmin(playerid, level, appointedid)
+### AddAdminAccount(playerid, level, appointedid)
 	Описание:
 	    Назначает игрока администратором
 
