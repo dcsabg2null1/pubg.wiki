@@ -31,7 +31,7 @@
 	    OnPlayerDisconnect(playerid)
 
 
-#api >> users_admin
+# api >> users_admin
 ***
 
 ### IsPlayerAdminFromName(name[])
