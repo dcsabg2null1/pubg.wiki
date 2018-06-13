@@ -34,6 +34,7 @@
 ### SendAdminMessage(color, message[])  
 	Описание:
 	    Отправляет сообщение в админ-чат
+
 	Параметры:
 	    <int:color> - Цвет сообщения
 	    <string:message> - Сообщение
