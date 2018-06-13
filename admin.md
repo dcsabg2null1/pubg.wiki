@@ -1,21 +1,6 @@
 # Init
 ***
 
-### AddAdminIterator(playerid)
-	Описание:
-	    Добавляет ID игрока в итератор Admin
-	    (foreach(new i:Admin))
-        
-	Параметры:
-	    <int:playerid> - ID игрока
-
-### RemoveAdminIterator(playerid)
-	Описание:
-	    Удаляет игрока из итератора Admin
-        
-	Параметры:
-	    <int:playerid> - ID игрока
-
 ### SetPlayerAdminLevel(playerid, level)
 	Описание:
 	    Устанавливает игроку уровень админ прав
@@ -23,9 +8,6 @@
 	Параметры:
 	    <int:playerid> - ID игрока
 	    <int:level> - уровень админ прав
-
-	Автовызываемая функция:
-	    AddAdminIterator(playerid)
 
 ### GetPlayerAdminLevel(playerid)
 	Описание:
@@ -45,13 +27,16 @@
 	Параметры:
 	    <int:playerid> - ID игрока
 
-	Автовызываемая функция:
-	    RemoveAdminIterator(playerid)
-
 	Автовызов:
 	    OnPlayerConnect(playerid)
 	    OnPlayerDisconnect(playerid)
 
+### SendAdminMessage(color, message[])  
+	Описание:
+	    Отправляет сообщение в админ-чат
+	Параметры:
+	    <int:color> - Цвет сообщения
+	    <string:message> - Сообщение
 
 # api >> users_admin
 ***
@@ -99,3 +84,15 @@
 
 	Автовызываемая функция:
 	    SetPlayerAdminLevel(playerid, level)
+
+# api >> log_admin
+***
+
+### AddAdminLogRow(name[])
+	Описание:
+	    Добавляет лог действия в базу данных 
+
+	Параметры:
+	    <int:accid> - ID аккаунта игрока, который совершил действие
+	    <string:message> - Сообщение
+	    <int:AdminLogType:typeid> - Тип записи
