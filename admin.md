@@ -87,6 +87,11 @@
 
 # api >> log_admin
 ***
+	AdminLogType: {
+		CMD_A = 1, // Команда /a
+		CMD_PM = 2, // Команда /pm
+		CMD_SLAP = 3 // Команда /slap
+	};
 
 ### AddAdminLogRow(name[])
 	Описание:
